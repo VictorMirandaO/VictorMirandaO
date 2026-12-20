@@ -27,10 +27,15 @@ Estudante do curso técnico em **Desenvolvimento de Sistemas (Proz)** e do curso
 
 🎄 **[victor-labz-arvore-natal](https://github.com/VictorMirandaO/victor-labz-arvore-natal)** — árvore de Natal animada em Python no terminal, com neve caindo, LEDs em espiral e letra sincronizada por timestamp.
 
+## Experiência
+
+- 💼 **Jovem aprendiz administrativo — Grupo Rodap** (desde abril/2025, Ribeirão das Neves/MG): controle operacional de frotas, atendimento a motoristas, organização de documentos, planilhas e sistemas internos — e interesse em automação e IA para otimizar processos.
+
 ## Formação
 
 - 🎓 Curso técnico em **Desenvolvimento de Sistemas** — Proz (em andamento)
-- 🗂️ Curso **técnico administrativo** (em andamento) — visão de processos e gestão que complementa a parte técnica
+- 🗂️ Curso técnico em **Administração — SEST SENAT** (2025–2027, em andamento) — visão de processos e gestão que complementa a parte técnica
+- 🏅 Certificado **Google AI**
 - ☁️ Curso de **AWS** na Proz (iniciado, não concluído)
 
 ## Agora
