@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Victor 👋
 
-Estudante de tecnologia construindo o **Victor Labz** — projetos reais de bancada, maker e cibersegurança, aprendendo em público e sem fingir que já sei tudo.
+Estudante do curso técnico em **Desenvolvimento de Sistemas (Proz)** e do curso **técnico administrativo**, construindo o **Victor Labz** — projetos reais de bancada, maker e cibersegurança, aprendendo em público e sem fingir que já sei tudo.
 
 - 🔐 Estudando **cibersegurança** desde os fundamentos, com objetivo de atuar com **perícia em crimes cibernéticos**
 - 🛠️ Maker: **ESP32, Arduino**, eletrônica e projetos de bancada
@@ -26,6 +26,12 @@ Estudante de tecnologia construindo o **Victor Labz** — projetos reais de banc
 ## Projeto em destaque
 
 🎄 **[victor-labz-arvore-natal](https://github.com/VictorMirandaO/victor-labz-arvore-natal)** — árvore de Natal animada em Python no terminal, com neve caindo, LEDs em espiral e letra sincronizada por timestamp.
+
+## Formação
+
+- 🎓 Curso técnico em **Desenvolvimento de Sistemas** — Proz (em andamento)
+- 🗂️ Curso **técnico administrativo** (em andamento) — visão de processos e gestão que complementa a parte técnica
+- ☁️ Curso de **AWS** na Proz (iniciado, não concluído)
 
 ## Agora
 
